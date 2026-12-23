@@ -1,0 +1,1 @@
+{"launched":false,"contract":null,"fee_wallet":null,"memos":[],"ledger":{"claimed_sol":0,"claimed_usd":0,"gpu_budget_usd":0,"gpu_hours_funded":0,"topped_up_usd":0,"owed_usd":0,"entries":[]},"settings":{"claim_every_min":60,"gpu_hourly_usd":2.86,"gpu_share":0.9,"provider":"Spheron","dry_run":true}}
